@@ -142,7 +142,7 @@
     "rx": "^4.1.0",
     "rx-dom": "^7.0.3",
     "sanitize-html": "^1.11.1",
-    "snyk": "^1.69.1",
+    "snyk": "^1.1302.1",
     "store": "git+https://github.com/berkeleytrue/store.js.git#feature/noop-server",
     "stripe": "^6.1.0",
     "uuid": "^3.0.1",
